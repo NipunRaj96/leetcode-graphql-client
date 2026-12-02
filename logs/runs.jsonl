@@ -25,3 +25,4 @@
 {"ts": "2026-11-30T04:37:07.452279+00:00", "account": "default", "date": "2026-11-30", "problem": "Apply Discount Every n Orders", "slug": "apply-discount-every-n-orders", "lang": "javascript", "votes": 0, "attempt": 1, "status": "Accepted", "correct": 25, "total": 25}
 {"ts": "2026-11-30T08:46:50.696705+00:00", "account": "default", "date": "2026-11-30", "problem": "Apply Discount Every n Orders", "slug": "apply-discount-every-n-orders", "lang": "javascript", "votes": 0, "attempt": 1, "status": "Accepted", "correct": 25, "total": 25}
 {"ts": "2026-12-01T16:20:59.303930+00:00", "account": "default", "date": "2026-12-01", "problem": "Ugly Number III", "slug": "ugly-number-iii", "lang": "java", "votes": 9, "attempt": 1, "status": "Accepted", "correct": 53, "total": 53}
+{"ts": "2026-12-02T18:19:42.001839+00:00", "account": "default", "date": "2026-12-02", "problem": "Smallest String With Swaps", "slug": "smallest-string-with-swaps", "status": "AuthFailed"}
